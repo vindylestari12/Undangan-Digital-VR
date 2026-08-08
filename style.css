@@ -265,7 +265,7 @@ a {
 
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap');
 /* =====================================
    OPENING SECTION
 ===================================== */
@@ -331,11 +331,12 @@ a {
 
 
 .opening-text {
-
     margin-top: 30px;
-
-    letter-spacing: 3px;
-
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
 }
 
 
@@ -346,6 +347,7 @@ a {
     font-weight: 400;
     margin: 18px 0;
     line-height: 1.2;
+    letter-spacing: 1px;
 }
 
 .opening h1 span {
@@ -357,23 +359,21 @@ a {
 
 
 .opening h3 {
-
+    font-family: 'Cormorant Garamond', serif;
     font-size: 20px;
-
-    font-weight: 300;
-
-    letter-spacing: 5px;
-
+    font-weight: 400;
+    font-style: italic;
+    letter-spacing: 3px;
 }
 
 
 
 .date {
-
     margin: 20px 0;
-
+    font-family: 'Cormorant Garamond', serif;
     font-size: 18px;
-
+    font-weight: 500;
+    letter-spacing: 3px;
 }
 
 
@@ -2262,4 +2262,32 @@ body.invitation-open .petals {
     -webkit-tap-highlight-color: transparent;
     user-select: none;
     -webkit-user-select: none;
+}
+/* ================================
+   OPENING - MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+    .opening h1 {
+        font-size: 42px;
+        margin: 15px 0;
+        line-height: 1.2;
+    }
+
+    .opening-text {
+        font-size: 14px;
+        letter-spacing: 3px;
+    }
+
+    .opening h3 {
+        font-size: 17px;
+        letter-spacing: 2px;
+    }
+
+    .date {
+        font-size: 16px;
+        letter-spacing: 2px;
+    }
+
 }
